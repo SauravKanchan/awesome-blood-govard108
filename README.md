@@ -915,6 +915,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [aws-waf-simulator](https://github.com/rezigned/aws-waf-simulator) - Traces and compares AWS WAF rules in the browser without uploading them. ([Site](https://rezigned.com/aws-waf-simulator/))
 - [BloodVessel](https://github.com/z99wE/BloodVessel) - Verifies, stores and unpacks OCI container images, and hands execution to runc or crun.
 - [bleaks](https://github.com/ricardo-devis-agullo/bleaks) - Port of the betterleaks secret scanner for folders, archives and Git history.
+- [ramcap](https://github.com/SauravKanchan/ramcap) - Stops a command and everything it started when their total memory passes a cap, for macOS.
 
 ### Documents and publishing
 
